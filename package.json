@@ -1,6 +1,6 @@
 {
   "name": "@edwardjgriggs/skill-forge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create, validate, and publish high-quality agent skills for Claude, Grok, Cursor and friends. npx skill-forge",
   "type": "module",
   "bin": {
@@ -38,14 +38,16 @@
   "publishConfig": {
     "access": "public"
   },
-  "devDependencies": {
+  "dependencies": {
     "@clack/prompts": "^1.6.0",
-    "@types/node": "^26.0.1",
     "cac": "^7.0.0",
     "picocolors": "^1.1.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1",
     "tsx": "^4.22.4",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.9",
-    "zod": "^4.4.3"
+    "vitest": "^4.1.9"
   }
 }
