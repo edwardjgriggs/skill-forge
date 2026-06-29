@@ -1,5 +1,5 @@
 {
-  "name": "skill-forge",
+  "name": "@edwardjgriggs/skill-forge",
   "version": "0.1.0",
   "description": "Create, validate, and publish high-quality agent skills for Claude, Grok, Cursor and friends. npx skill-forge",
   "type": "module",
@@ -34,6 +34,9 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/edwardjgriggs/skill-forge.git"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "devDependencies": {
     "@clack/prompts": "^1.6.0",

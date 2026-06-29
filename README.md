@@ -7,7 +7,7 @@
 **One command. Proper structure. Real patterns from people who ship lots of these.**
 
 ```bash
-npx skill-forge create my-new-detection --template detection
+npx @edwardjgriggs/skill-forge create my-new-detection --template detection
 ```
 
 ## Extract to its own GitHub repo & publish (quick)
@@ -18,9 +18,9 @@ npx skill-forge create my-new-detection --template detection
 4. `npm install && npm run build && npm test`
 5. `git init && git add . && git commit -m "init"`
 6. Push to GitHub.
-7. `npm publish`
+7. `npm publish --access public` (required first time for scoped packages like @edwardjgriggs/skill-forge)
 
-Users will then be able to `npx skill-forge` and also `npx skills add https://github.com/you/skill-forge`.
+Users will then be able to `npx @edwardjgriggs/skill-forge` (or install globally) and also `npx skills add https://github.com/you/skill-forge` for skills you generate with it.
 
 ## Why this exists
 
@@ -40,12 +40,12 @@ skill-forge bakes those patterns in so your skills look and behave like the ones
 
 ```bash
 # Create a new skill
-npx skill-forge create tenant-audit --template ops
+npx @edwardjgriggs/skill-forge create tenant-audit --template ops
 
 cd tenant-audit
 
 # Validate it
-npx skill-forge validate .
+npx @edwardjgriggs/skill-forge validate .
 
 # Install (Grok example)
 cp -r . ~/.grok/skills/tenant-audit
@@ -81,7 +81,7 @@ my-skill/
 ## Install the CLI globally (optional)
 
 ```bash
-npm install -g skill-forge
+npm install -g @edwardjgriggs/skill-forge
 ```
 
 ## Windows notes
@@ -91,7 +91,7 @@ Works great under PowerShell and Windows Terminal. Paths are handled with `node:
 Recommended install for daily use:
 
 ```powershell
-npm install -g skill-forge
+npm install -g @edwardjgriggs/skill-forge
 ```
 
 Or just keep using `npx` — zero friction.
