@@ -1,0 +1,48 @@
+{
+  "name": "skill-forge",
+  "version": "0.1.0",
+  "description": "Create, validate, and publish high-quality agent skills for Claude, Grok, Cursor and friends. npx skill-forge",
+  "type": "module",
+  "bin": {
+    "skill-forge": "./dist/cli.js"
+  },
+  "main": "./dist/cli.js",
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "echo 'add eslint later'",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "skill",
+    "agent",
+    "cli",
+    "grok",
+    "cursor",
+    "ai",
+    "scaffold"
+  ],
+  "author": "Eddie Griggs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edwardjgriggs/skill-forge.git"
+  },
+  "devDependencies": {
+    "@clack/prompts": "^1.6.0",
+    "@types/node": "^26.0.1",
+    "cac": "^7.0.0",
+    "picocolors": "^1.1.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9",
+    "zod": "^4.4.3"
+  }
+}

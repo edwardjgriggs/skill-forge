@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - name: Smoke create all templates
+        run: |
+          npm link
+          skill-forge create test-base --template base --path . --non-interactive
+          skill-forge validate test-base
+          skill-forge create test-ops --template ops --path . --non-interactive
+          skill-forge validate test-ops
+          # add others if desired
+          Remove-Item -Recurse -Force test-base, test-ops -ErrorAction SilentlyContinue
+      - name: Doctor
+        run: skill-forge doctor
