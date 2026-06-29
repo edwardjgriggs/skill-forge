@@ -2,7 +2,7 @@
 
 > Create production-grade skills for Claude Code, Grok, Cursor, and other AI coding agents — in seconds.
 
-[![npm](https://img.shields.io/npm/v/skill-forge)](https://www.npmjs.com/package/skill-forge)
+[![npm](https://img.shields.io/npm/v/@edwardjgriggs/skill-forge)](https://www.npmjs.com/package/@edwardjgriggs/skill-forge)
 
 **One command. Proper structure. Real patterns from people who ship lots of these.**
 
@@ -20,7 +20,7 @@ npx @edwardjgriggs/skill-forge create my-new-detection --template detection
 6. Push to GitHub.
 7. `npm publish --access public` (required first time for scoped packages like @edwardjgriggs/skill-forge)
 
-Users will then be able to `npx @edwardjgriggs/skill-forge` (or install globally) and also `npx skills add https://github.com/you/skill-forge` for skills you generate with it.
+Users will then be able to `npx @edwardjgriggs/skill-forge` (or install globally) and also `npx skills add https://github.com/you/my-awesome-skill` for skills you generate with it.
 
 ## Why this exists
 
